@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my personal blog </title>
+    <link rel="stylesheet" href="Styles.CSS">
+    
+    <style>
+        h1 ,h2{
+            color: palevioletred;
+        }
+        div,p{
+            border-style: solid;
+            border-width: 1px;
+            border-radius: 10px;
+            
+
+            padding-left: 10px;
+            padding: right 10px; 
+        
+            margin-top: 60px;
+
+            
+        }
+
+    </style>
+</head>
+<body>
+   <header>
+    <h1>welcom to my personal blog</h1>
+    <p>My name is Nour, I study software engineering at Middle East University, I am 20 years old,</p>
+    <img src="img.jpeg" alt="img" width="100">
+
+   </header> 
+   <nav>
+    <ul>
+    <li><a href="#artical1"Artical1 >Artical1</a> </li>
+    <li><a href="#artical2"Artical2>Artical2</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="https://github.com/noor-altorshan" target="_blank">External Link 1</a></li>
+    <li><a href="https://www.instagram.com/noor_altorshan/profilecard/?igsh=MWYzc3IyY2t4ZXRhZQ==" target="_blank">External Link 2</a></li>
+    </ul>
+    
+   </nav>
+   <main>
+    <section id="artical1">
+    <article>
+     <h2>My favorite hobbies</h2>
+     <p>My favorite hobby is riding horses. Every weekend I like to ride them and take care of them. There are many colors of horses: black, brown, and white. My favorite color is brown.</p>
+    <img src="horse.jpg"  width="100" lang="100" >
+    </article>
+    </section>
+
+    <section id="artical2">
+        <article>
+            <h2>My Top 5 Travel Destinations</h2>
+            <p>Here are my top travel destinations that everyone should consider visiting:</p>
+            <ul>
+                <li>Kyoto, Japan - Known for its historic temples and cherry blossoms.</li>
+                <li>Paris, France - The city of love and art.</li>
+                <li>New York City, USA - A vibrant city that never sleeps.</li>
+                <li>Cape Town, South Africa - Beautiful landscapes and rich culture.</li>
+                <li>Rome, Italy - A historic city with ancient ruins.</li>
+            </ul>
+        </article>
+    </section>
+    <footer id="contact">
+        <h2>Contact Me</h2>
+        <form action="#" method="post">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required maxlength="50">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label>Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+
+            <label for="feedback">Feedback:</label>
+            <textarea id="feedback" name="feedback" maxlength="200" placeholder="Your feedback here..."></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </footer>
+    
+   </main>
+</body>
+</html>
